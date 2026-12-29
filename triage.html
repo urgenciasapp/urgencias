@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>¿Qué es el Triage? · Servicio de Urgencia Hospital de Frutillar</title>
 <meta name="description" content="Cómo funciona la categorización de pacientes (triage) en el Servicio de Urgencia: categorías C1 a C5, tiempos referenciales y ejemplos clínicos.">
-<meta name="theme-color" content="#0F6E7A">
+<meta name="theme-color" content="#0A3A57">
 <link rel="canonical" href="https://urgenciasapp.github.io/urgencias/triage.html">
 
 <meta property="og:type" content="website">
@@ -26,9 +26,9 @@
 <!-- Fuentes: carga asíncrona para no bloquear el renderizado -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700;800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700;800&display=swap"></noscript>
 
 <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -38,23 +38,18 @@
 <!-- ====== ENCABEZADO COMPARTIDO (igual en todas las páginas) ====== -->
 <header>
   <div class="a11y-bar" role="region" aria-label="Opciones de accesibilidad">
-    <span class="a11y-label">Texto</span>
     <button type="button" id="a11y-dec" aria-label="Disminuir tamaño del texto">A−</button>
     <button type="button" id="a11y-inc" aria-label="Aumentar tamaño del texto">A+</button>
-    <button type="button" id="a11y-contrast" aria-pressed="false">◐ Alto contraste</button>
+    <button type="button" id="a11y-contrast" aria-pressed="false">Alto contraste</button>
   </div>
 
   <div class="topbar">
     <a class="brand" href="index.html">Servicio de Urgencia<small>Hospital de Frutillar</small></a>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menú</button>
   </div>
 
   <nav class="mainnav" aria-label="Navegación principal">
-    <div class="nav-inner">
-      <span class="nav-label">Menú</span>
-      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú de navegación">
-        <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
-      </button>
-      <ul class="nav-menu" id="nav-menu">
+    <ul class="nav-menu" id="nav-menu">
         <li><a href="index.html">Inicio</a></li>
         <li><a href="donde-consultar.html">¿Dónde consultar?</a></li>
         <li><a href="tiempos-espera.html">Tiempos de espera</a></li>
@@ -63,18 +58,21 @@
         <li><a href="pediatria.html">Urgencias Pediátricas</a></li>
         <li><a href="faq.html">Preguntas frecuentes</a></li>
       </ul>
-    </div>
   </nav>
 </header>
+<svg class="horizon" viewBox="0 0 400 56" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+  <path fill="#2F6F96" d="M196 47q52-10 88-38q6-4 12 0q36 28 92 38z"/>
+  <path fill="#fff" d="M269 20q9-6 15-11q6-4 12 0q6 5 15 11l-8-2-6 6-7-6-7 5-6-5z"/>
+  <path fill="var(--bg)" d="M-2000 46h4400v10h-4400z"/>
+</svg>
 <main id="contenido">
 
-  <div class="page-head reveal">
-    <span class="eyebrow">Servicio de Salud del Reloncaví</span>
+  <div class="page-head">
     <h1>¿Qué es el Triage?</h1>
     <p class="subtitle">En el Servicio de Urgencia, los pacientes no se atienden por orden de llegada, sino según la gravedad de su condición. Esto permite atender primero a quienes tienen mayor riesgo para su vida o su salud.</p>
   </div>
 
-  <section id="categorizacion" class="reveal section-flush">
+  <section id="categorizacion" class="section-flush">
     <div class="section-head">
       <h2>¿Cómo funciona?</h2>
       <p class="desc">Al llegar, un profesional de salud realizará una evaluación breve y asignará una categoría de atención (C1 a C5), de acuerdo con la normativa del Ministerio de Salud.</p>
@@ -125,12 +123,17 @@
     <p class="note">Los tiempos son referenciales y pueden variar según la saturación del servicio. Los pacientes más graves siempre tienen prioridad, independiente del orden de llegada.</p>
   </section>
 
-  <a class="btn btn-secondary back-home-bottom" href="index.html">← Volver al inicio</a>
+  <a class="btn btn-secondary back-home-bottom" href="index.html">Volver al inicio</a>
 
 </main>
 <footer>
   <p>Hospital de Frutillar · Servicio de Salud del Reloncaví - 2026</p>
 </footer>
+
+<nav class="actionbar" aria-label="Accesos rápidos">
+  <a class="btn btn-secondary" href="index.html">Inicio</a>
+  <a class="btn btn-sos" href="tel:131">Llamar al 131</a>
+</nav>
 
 <script src="js/main.js"></script>
 </body>

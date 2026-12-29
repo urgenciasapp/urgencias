@@ -13,7 +13,7 @@
   var root = document.documentElement;
   var FONT_KEY = 'hf_font_px';
   var HC_KEY = 'hf_high_contrast';
-  var MIN = 15, MAX = 23;
+  var MIN = 16, MAX = 24;
 
   var decBtn = document.getElementById('a11y-dec');
   var incBtn = document.getElementById('a11y-inc');
@@ -21,7 +21,7 @@
   if(!decBtn || !incBtn || !contrastBtn) return;
 
   function applyFont(px){ root.style.fontSize = px + 'px'; }
-  function currentPx(){ return parseFloat(getComputedStyle(root).fontSize) || 17; }
+  function currentPx(){ return parseFloat(getComputedStyle(root).fontSize) || 18; }
 
   // Restaurar preferencias guardadas
   try{
@@ -91,26 +91,4 @@
       }
     });
   }
-})();
-
-/* ---------------------------------------------------------------------
-   3. Animación de aparición al hacer scroll (respeta prefers-reduced-motion)
-   --------------------------------------------------------------------- */
-(function revealOnScroll(){
-  var items = document.querySelectorAll('.reveal');
-  if(!items.length) return;
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(reduced || !('IntersectionObserver' in window)){
-    items.forEach(function(el){ el.classList.add('is-visible'); });
-    return;
-  }
-  var observer = new IntersectionObserver(function(entries){
-    entries.forEach(function(entry){
-      if(entry.isIntersecting){
-        entry.target.classList.add('is-visible');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, {threshold:0.12});
-  items.forEach(function(el){ observer.observe(el); });
 })();
