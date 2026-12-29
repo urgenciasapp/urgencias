@@ -32,35 +32,27 @@
 
 <link rel="stylesheet" href="css/styles.css">
 </head>
-<body class="inner">
+<body>
 
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
-<!-- ====== ENCABEZADO COMPARTIDO (igual en todas las páginas) ====== -->
-<header>
-  <div class="topbar">
-    <a class="brand" href="index.html">Servicio de Urgencia<small>Hospital de Frutillar</small></a>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">+</span><span>Servicio de Urgencia<small>Hospital de Frutillar</small></span></a>
     <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menú</button>
+    <nav class="mainnav" aria-label="Navegación principal"><ul class="nav-menu" id="nav-menu"><li><a href="index.html">Inicio</a></li><li><a href="donde-consultar.html">¿Dónde consultar?</a></li><li><a href="tiempos-espera.html">Tiempos de espera</a></li><li><a href="triage.html">Triage</a></li><li><a href="embarazo.html">Obstétricas</a></li><li><a href="pediatria.html">Pediátricas</a></li><li><a href="faq.html">Preguntas frecuentes</a></li></ul></nav>
   </div>
-
-  <nav class="mainnav" aria-label="Navegación principal">
-    <ul class="nav-menu" id="nav-menu">
-        <li><a href="index.html">Inicio</a></li>
-        <li><a href="donde-consultar.html">¿Dónde consultar?</a></li>
-        <li><a href="tiempos-espera.html">Tiempos de espera</a></li>
-        <li><a href="triage.html">Triage</a></li>
-        <li><a href="embarazo.html">Urgencias Obstétricas</a></li>
-        <li><a href="pediatria.html">Urgencias Pediátricas</a></li>
-        <li><a href="faq.html">Preguntas frecuentes</a></li>
-      </ul>
-  </nav>
 </header>
 <main id="contenido">
-
   <div class="page-head tone-green">
+    <div class="wrap">
     <span class="head-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.600 7.100L4 21l1.900-5.400A8 8 0 1 1 21 12z"/><path d="M10 9.500a2.300 2.300 0 1 1 3 2.200c-.6.200-1 .6-1 1.300M12 15.800h.01"/></svg></span>
     <h1>Preguntas frecuentes</h1>
     <p class="subtitle">Respuestas a las dudas más comunes sobre tu atención.</p>
+    </div>
   </div>
+
+  <div class="wrap layout">
+    <div class="content">
 
   <!-- GRUPO 1: Categorización y espera -->
   <section id="faq-categorizacion" class="section-flush">
@@ -178,12 +170,24 @@
       <p>El Servicio de Urgencia del hospital atiende los 365 días del año, las 24 horas. El SAPU también atiende fines de semana y feriados (09:00–24:00 hrs); el CESFAM y el CECOSF no atienden esos días.</p>
     </details>
   </section>
-
-  <a class="btn btn-secondary back-home-bottom" href="index.html">Volver al inicio</a>
-
+    </div>
+    <aside class="aside">
+      <div class="aside-sos"><p class="aside-title">¿Emergencia vital?</p><p>Llama o acude de inmediato a Urgencia.</p><a class="btn" href="tel:131"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Llamar al 131</a></div>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Urgencia abierta 24 horas</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg><span>Av. Las Piedras s/n, Frutillar Bajo</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><a href="tel:+56652326900">(65) 232 6900</a></li>
+      </ul>
+    </aside>
+  </div>
 </main>
-<footer>
-  <p>Hospital de Frutillar · Servicio de Salud del Reloncaví - 2026</p>
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div><p class="foot-title">Urgencia Hospital de Frutillar</p><p>Atención las 24 horas, todos los días.<br>Av. Las Piedras s/n, Frutillar Bajo.</p></div>
+    <div><p class="foot-title">Teléfonos</p><p><a href="tel:131">SAMU 131</a><br><a href="tel:+56652326900">Hospital (65) 232 6900</a></p></div>
+    <nav aria-label="Secciones"><p class="foot-title">Secciones</p><ul><li><a href="index.html">Inicio</a></li><li><a href="donde-consultar.html">¿Dónde consultar?</a></li><li><a href="tiempos-espera.html">Tiempos de espera</a></li><li><a href="triage.html">Triage</a></li><li><a href="embarazo.html">Urgencias Obstétricas</a></li><li><a href="pediatria.html">Urgencias Pediátricas</a></li><li><a href="faq.html">Preguntas frecuentes</a></li></ul></nav>
+  </div>
+  <p class="wrap foot-legal">Hospital de Frutillar · Servicio de Salud del Reloncaví - 2026</p>
 </footer>
 
 <nav class="actionbar" aria-label="Accesos rápidos">
