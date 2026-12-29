@@ -13,7 +13,7 @@
   var root = document.documentElement;
   var FONT_KEY = 'hf_font_px';
   var HC_KEY = 'hf_high_contrast';
-  var MIN = 16, MAX = 24;
+  var MIN = 12, MAX = 32, STEP = 2;
 
   var decBtn = document.getElementById('a11y-dec');
   var incBtn = document.getElementById('a11y-inc');
@@ -34,12 +34,12 @@
   }catch(e){ /* localStorage no disponible: se ignora silenciosamente */ }
 
   incBtn.addEventListener('click', function(){
-    var px = Math.min(MAX, currentPx() + 1);
+    var px = Math.min(MAX, currentPx() + STEP);
     applyFont(px);
     try{ localStorage.setItem(FONT_KEY, px); }catch(e){}
   });
   decBtn.addEventListener('click', function(){
-    var px = Math.max(MIN, currentPx() - 1);
+    var px = Math.max(MIN, currentPx() - STEP);
     applyFont(px);
     try{ localStorage.setItem(FONT_KEY, px); }catch(e){}
   });
