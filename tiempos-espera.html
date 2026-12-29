@@ -32,7 +32,7 @@
 
 <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
+<body class="inner">
 
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
 <!-- ====== ENCABEZADO COMPARTIDO (igual en todas las páginas) ====== -->
@@ -60,14 +60,10 @@
       </ul>
   </nav>
 </header>
-<svg class="horizon" viewBox="0 0 400 56" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
-  <path fill="#2F6F96" d="M196 47q52-10 88-38q6-4 12 0q36 28 92 38z"/>
-  <path fill="#fff" d="M269 20q9-6 15-11q6-4 12 0q6 5 15 11l-8-2-6 6-7-6-7 5-6-5z"/>
-  <path fill="var(--bg)" d="M-2000 46h4400v10h-4400z"/>
-</svg>
 <main id="contenido">
 
-  <div class="page-head">
+  <div class="page-head tone-blue">
+    <span class="head-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
     <h1>Tiempos de espera</h1>
     <p class="subtitle">El tiempo de espera depende de tu categoría y de cuántos pacientes graves se están atendiendo, no del orden de llegada.</p>
   </div>
@@ -94,6 +90,9 @@
       <p class="desc">Tu prioridad y tu tiempo de espera dependen de la categoría asignada en el triage.</p>
     </div>
     <p class="note">Tu categoría de triage puede cambiar durante la espera si tu condición clínica cambia. Si notas que empeoras, avisa al personal de inmediato.</p>
+
+    <ol class="scale" aria-label="Orden de prioridad: C1 se atiende primero, C5 al final"><li class="c1">C1</li><li class="c2">C2</li><li class="c3">C3</li><li class="c4">C4</li><li class="c5">C5</li></ol>
+    <p class="scale-legend"><span>Se atiende primero</span><span>Puede esperar más</span></p>
 
     <article class="triage-card c1">
       <div class="code">C1</div>
@@ -146,13 +145,13 @@
       <p class="desc">Estos son los pasos generales. No todos los pacientes pasan por exámenes o quedan hospitalizados.</p>
     </div>
     <ol class="flow-list">
-      <li><span class="flow-ico" aria-hidden="true">🚪</span><div><strong>Ingreso</strong><p>Llegas al Servicio de Urgencia.</p></div></li>
-      <li><span class="flow-ico" aria-hidden="true">🗂️</span><div><strong>Admisión</strong><p>Se registran tus datos y tu previsión de salud.</p></div></li>
-      <li><span class="flow-ico" aria-hidden="true">🩺</span><div><strong>Triage</strong><p>Un profesional evalúa tu riesgo y asigna tu categoría (C1–C5).</p></div></li>
-      <li><span class="flow-ico" aria-hidden="true">👨‍⚕️</span><div><strong>Evaluación médica</strong><p>El médico revisa tu historia y te examina.</p></div></li>
-      <li><span class="flow-ico" aria-hidden="true">🔬</span><div><strong>Exámenes</strong><p>Si son necesarios: sangre, orina, imágenes u otros.</p></div></li>
-      <li><span class="flow-ico" aria-hidden="true">💉</span><div><strong>Tratamiento</strong><p>Recibes las indicaciones o procedimientos necesarios.</p></div></li>
-      <li><span class="flow-ico" aria-hidden="true">🏠</span><div><strong>Alta u hospitalización</strong><p>Vuelves a casa con indicaciones, o quedas hospitalizado si lo requieres.</p></div></li>
+      <li><span class="flow-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4h10v17M3 21h18M12 12h.01"/></svg></span><div><strong>Ingreso</strong><p>Llegas al Servicio de Urgencia.</p></div></li>
+      <li><span class="flow-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H6v17h12V4h-3M9 3h6v3H9zM9 12h6M9 16h4"/></svg></span><div><strong>Admisión</strong><p>Se registran tus datos y tu previsión de salud.</p></div></li>
+      <li><span class="flow-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M6.500 11h11M9 16h6M11 20.500h2"/></svg></span><div><strong>Triage</strong><p>Un profesional evalúa tu riesgo y asigna tu categoría (C1–C5).</p></div></li>
+      <li><span class="flow-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v6a5 5 0 0 0 10 0V3M11 14v2a4 4 0 0 0 8 0v-2"/><circle cx="19" cy="12" r="2"/></svg></span><div><strong>Evaluación médica</strong><p>El médico revisa tu historia y te examina.</p></div></li>
+      <li><span class="flow-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M8 15h8"/></svg></span><div><strong>Exámenes</strong><p>Si son necesarios: sangre, orina, imágenes u otros.</p></div></li>
+      <li><span class="flow-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 3 3 3M16 5l3 3-9 9H7v-3zM7 17l-4 4M11 10l2 2"/></svg></span><div><strong>Tratamiento</strong><p>Recibes las indicaciones o procedimientos necesarios.</p></div></li>
+      <li><span class="flow-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 9-8 9 8M5 10v11h14V10M10 21v-6h4v6"/></svg></span><div><strong>Alta u hospitalización</strong><p>Vuelves a casa con indicaciones, o quedas hospitalizado si lo requieres.</p></div></li>
     </ol>
   </section>
 

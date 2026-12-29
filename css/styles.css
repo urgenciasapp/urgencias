@@ -77,9 +77,6 @@ header{background:var(--primary-dark); color:#fff;}
 }
 .nav-menu a.active{background:var(--focus); color:#1A1203;}
 
-/* Horizonte: volcán Osorno sobre el lago Llanquihue */
-.horizon{display:block; width:100%; height:56px; background:var(--primary-dark);}
-
 /* ---------- Estructura ---------- */
 main{max-width:var(--maxw); margin:0 auto; padding:0 1rem;}
 .page-head{padding:1.4rem 0 1rem;}
@@ -106,23 +103,6 @@ section.section-flush{border-top:0; padding-top:.2rem;}
 .emergency h2{margin-bottom:.3rem;}
 .emergency p{margin-bottom:.9rem;}
 .emergency .btn{display:flex; width:100%; background:#fff; color:var(--danger); font-size:1.2rem; font-weight:800;}
-.index-group{border:0; padding:1.2rem 0 0;}
-.index-list{list-style:none; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden;}
-.index-list li + li{border-top:1px solid var(--line);}
-.index-list a{
-  display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:.9rem;
-  padding:1rem; text-decoration:none; color:var(--ink);
-}
-.index-list a:active{background:var(--primary-tint);}
-.index-list strong{display:block; font-size:1.1rem; line-height:1.3;}
-.index-list span span{display:block; color:var(--ink-soft); font-size:.92rem; line-height:1.4;}
-.ico-box{
-  display:flex; align-items:center; justify-content:center; width:2.8rem; height:2.8rem;
-  border-radius:12px; background:var(--primary-tint); color:var(--primary-dark);
-}
-.ico-box svg{width:1.6rem; height:1.6rem;}
-.chev{width:1.2rem; height:1.2rem; color:var(--primary);}
-
 /* ---------- Avisos y tarjetas ---------- */
 .alert{background:var(--danger-tint); border:2px solid var(--danger); border-radius:12px; padding:1rem;}
 .alert strong{color:var(--danger);}
@@ -226,6 +206,78 @@ footer{max-width:var(--maxw); margin:1.5rem auto 0; padding:1.2rem 1rem 7rem; bo
   .actionbar{left:50%; right:auto; transform:translateX(-50%); width:var(--maxw); border:1px solid var(--line); border-radius:16px 16px 0 0;}
 }
 
+/* ---------- Capa visual ---------- */
+body{background:#EAF2F7;}
+.tone-teal{--t:#0B7285; --tb:#DDF3F5;}
+.tone-blue{--t:#1D5FA8; --tb:#E0ECFB;}
+.tone-violet{--t:#5B3FA8; --tb:#ECE6FA;}
+.tone-rose{--t:#A8325F; --tb:#FBE4EC;}
+.tone-amber{--t:#8A5300; --tb:#FFEFCB;}
+.tone-green{--t:#1E6B43; --tb:#E0F3E7;}
+
+.hero{background:var(--primary-dark); color:#fff; margin:0 -1rem; padding:.6rem 1rem 0; border-radius:0 0 28px 28px; overflow:hidden;}
+.hero h1{margin:0;}
+.scene{display:block; width:calc(100% + 2rem); max-width:none; margin:0 -1rem;}
+.emergency{margin-top:1rem; box-shadow:0 8px 20px rgba(180,35,24,.28);}
+.emergency-ico{float:right; width:3rem; height:3rem; margin:0 0 .4rem .6rem; padding:.55rem; border-radius:50%; background:rgba(255,255,255,.18);}
+.emergency-ico svg{display:block; width:100%; height:100%;}
+
+.index-group{border:0; padding:1.3rem 0 0;}
+.tiles{list-style:none; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(8.2rem,100%),1fr)); gap:.8rem;}
+.tiles li{display:flex;}
+@media (max-width:699px){.tiles li:last-child:nth-child(odd){grid-column:1 / -1;}}
+.tiles a{
+  flex:1; display:flex; flex-direction:column; gap:.35rem; padding:1rem; min-width:0;
+  background:var(--tb); color:var(--ink); text-decoration:none; border-radius:20px;
+  border-bottom:5px solid var(--t); box-shadow:0 3px 10px rgba(15,31,42,.08);
+}
+.tiles a:active{transform:translateY(2px); border-bottom-width:3px;}
+.tiles strong{font-size:1.02rem; line-height:1.25; hyphens:auto;}
+.tiles .desc{font-size:.85rem; line-height:1.35; color:var(--ink-soft);}
+.ico-box{display:flex; align-items:center; justify-content:center; width:3.4rem; height:3.4rem; margin-bottom:.3rem; border-radius:50%; background:var(--t); color:#fff;}
+.ico-box svg{width:1.9rem; height:1.9rem;}
+
+.page-head{margin:1rem 0 1.2rem; padding:1.3rem 1.2rem; background:var(--tb); border-radius:24px; border-bottom:6px solid var(--t);}
+.head-ico{display:flex; align-items:center; justify-content:center; width:4rem; height:4rem; margin-bottom:.8rem; border-radius:50%; background:var(--t); color:#fff;}
+.head-ico svg{width:2.3rem; height:2.3rem;}
+
+.card, .hours-row, .bring-card, .contact-list li, details{box-shadow:0 3px 10px rgba(15,31,42,.07);}
+.section-head h2{display:flex; align-items:center; gap:.6rem;}
+.section-head h2::before{content:""; flex-shrink:0; width:.45rem; height:1.5rem; border-radius:4px; background:var(--primary);}
+
+/* Señales y síntomas como fichas con marca */
+.card-signs, .card-urgent, .card-primary{padding:.8rem;}
+.card-urgent h3, .card-primary h3{padding:.2rem .3rem;}
+.card-signs ul, .card-urgent ul, .card-primary ul{list-style:none; padding:0; display:grid; gap:.5rem; margin:0;}
+.card-signs li, .card-urgent li, .card-primary li{display:flex; gap:.7rem; align-items:center; margin:0; padding:.7rem .8rem; border-radius:12px; background:var(--danger-tint);}
+.card-signs li::before, .card-urgent li::before, .card-primary li::before{
+  content:"!"; display:flex; align-items:center; justify-content:center; flex-shrink:0;
+  width:1.7rem; height:1.7rem; border-radius:50%; background:var(--danger); color:#fff; font-weight:800;
+}
+.card-primary li{background:#E6F4EC;}
+.card-primary li::before{content:"✓"; background:var(--ok);}
+
+.bring-grid{grid-template-columns:repeat(auto-fit,minmax(min(8.2rem,100%),1fr));}
+.bring-card{display:flex; flex-direction:column; align-items:center; text-align:center; gap:.25rem; padding:1rem .7rem; border-radius:18px;}
+.bring-ico{display:flex; align-items:center; justify-content:center; width:3.2rem; height:3.2rem; border-radius:50%; background:var(--primary-tint); color:var(--primary);}
+.bring-ico svg{width:1.8rem; height:1.8rem;}
+.bring-card h3{font-size:.98rem; hyphens:auto;}
+.bring-card p{font-size:.85rem; line-height:1.35;}
+
+.scale{list-style:none; display:grid; grid-template-columns:repeat(5,1fr); gap:4px; margin:0; padding:0;}
+.scale li{display:flex; align-items:center; justify-content:center; min-height:2.8rem; border-radius:8px; background:var(--c); color:var(--on); font-weight:800;}
+.scale-legend{display:flex; justify-content:space-between; gap:1rem; margin:.3rem 0 1rem; font-size:.85rem; color:var(--ink-soft);}
+.triage-card{padding:0; overflow:hidden; column-gap:0; box-shadow:0 4px 12px rgba(15,31,42,.09);}
+.triage-card .code{width:4.4rem; height:100%; min-height:4.2rem; border-radius:0 0 16px 0; grid-row:1;}
+.triage-card h3{padding:.6rem .9rem;}
+.triage-card .meta{margin:.8rem 1rem 0; padding:.5rem .8rem; border-radius:10px; background:var(--primary-tint);}
+.triage-card .examples{margin:0; padding:.6rem 1rem 1rem;}
+
+.flow-ico{border:0; background:var(--primary); color:#fff;}
+.flow-ico svg, .contact-list .ico svg{width:1.5rem; height:1.5rem;}
+.flow-list li > div{flex:1; background:var(--surface); border-radius:14px; padding:.7rem .9rem; box-shadow:0 3px 10px rgba(15,31,42,.07);}
+.contact-list .ico{display:flex; align-items:center; justify-content:center; flex-shrink:0; width:2.6rem; height:2.6rem; border-radius:50%; background:var(--primary-tint); color:var(--primary);}
+
 /* ---------- Alto contraste ---------- */
 html.hc{
   --bg:#000; --surface:#000; --ink:#fff; --ink-soft:#fff; --primary:#FFD400; --primary-dark:#000;
@@ -237,6 +289,13 @@ html.hc .nav-menu a.active, html.hc .btn-primary{background:#FFD400; color:#000;
 html.hc .btn-secondary{color:#FFD400;}
 html.hc .emergency{background:#000; border:3px solid #FF8A80;}
 html.hc .emergency .btn, html.hc .btn-sos{background:#FFD400; color:#000;}
-html.hc .index-list a, html.hc .brand{color:#fff;}
-html.hc .note, html.hc .ico-box, html.hc .tag{border:1px solid #fff;}
+html.hc .brand{color:#fff;}
+html.hc .note, html.hc .tag{border:1px solid #fff;}
 html.hc .tag{background:#000; color:#fff;}
+html.hc body{background:#000;}
+html.hc .hero{background:#000;}
+html.hc .scene{display:none;}
+html.hc .tiles a, html.hc .page-head{--tb:#000; --t:#fff; border:2px solid #fff;}
+html.hc .ico-box, html.hc .head-ico, html.hc .bring-ico, html.hc .flow-ico, html.hc .contact-list .ico{background:#000; color:#FFD400; border:2px solid #fff;}
+html.hc .card-signs li, html.hc .card-urgent li, html.hc .card-primary li, html.hc .flow-list li > div, html.hc .triage-card .meta{background:#000; border:1px solid #fff;}
+html.hc .card-signs li::before, html.hc .card-urgent li::before, html.hc .card-primary li::before{color:#000;}

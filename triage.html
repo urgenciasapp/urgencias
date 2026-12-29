@@ -32,7 +32,7 @@
 
 <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
+<body class="inner">
 
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
 <!-- ====== ENCABEZADO COMPARTIDO (igual en todas las páginas) ====== -->
@@ -60,14 +60,10 @@
       </ul>
   </nav>
 </header>
-<svg class="horizon" viewBox="0 0 400 56" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
-  <path fill="#2F6F96" d="M196 47q52-10 88-38q6-4 12 0q36 28 92 38z"/>
-  <path fill="#fff" d="M269 20q9-6 15-11q6-4 12 0q6 5 15 11l-8-2-6 6-7-6-7 5-6-5z"/>
-  <path fill="var(--bg)" d="M-2000 46h4400v10h-4400z"/>
-</svg>
 <main id="contenido">
 
-  <div class="page-head">
+  <div class="page-head tone-violet">
+    <span class="head-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M6.500 11h11M9 16h6M11 20.500h2"/></svg></span>
     <h1>¿Qué es el Triage?</h1>
     <p class="subtitle">En el Servicio de Urgencia, los pacientes no se atienden por orden de llegada, sino según la gravedad de su condición. Esto permite atender primero a quienes tienen mayor riesgo para su vida o su salud.</p>
   </div>
@@ -78,6 +74,9 @@
       <p class="desc">Al llegar, un profesional de salud realizará una evaluación breve y asignará una categoría de atención (C1 a C5), de acuerdo con la normativa del Ministerio de Salud.</p>
     </div>
     <p class="note">La categoría de triage puede cambiar si tu estado de salud cambia. Si presentas nuevos síntomas o sientes que empeoras mientras esperas, informa de inmediato al personal de Urgencia.</p>
+
+    <ol class="scale" aria-label="Orden de prioridad: C1 se atiende primero, C5 al final"><li class="c1">C1</li><li class="c2">C2</li><li class="c3">C3</li><li class="c4">C4</li><li class="c5">C5</li></ol>
+    <p class="scale-legend"><span>Se atiende primero</span><span>Puede esperar más</span></p>
 
     <article class="triage-card c1">
       <div class="code">C1</div>
